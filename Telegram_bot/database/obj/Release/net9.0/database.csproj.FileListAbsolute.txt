@@ -1,0 +1,14 @@
+C:\Users\vikto\source\repos\Telegram_bot\database\bin\Release\net9.0\database.deps.json
+C:\Users\vikto\source\repos\Telegram_bot\database\bin\Release\net9.0\database.runtimeconfig.json
+C:\Users\vikto\source\repos\Telegram_bot\database\bin\Release\net9.0\database.dll
+C:\Users\vikto\source\repos\Telegram_bot\database\bin\Release\net9.0\database.pdb
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.csproj.AssemblyReference.cache
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.AssemblyInfoInputs.cache
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.AssemblyInfo.cs
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.csproj.CoreCompileInputs.cache
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.dll
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\refint\database.dll
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.pdb
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\database.genruntimeconfig.cache
+C:\Users\vikto\source\repos\Telegram_bot\database\obj\Release\net9.0\ref\database.dll

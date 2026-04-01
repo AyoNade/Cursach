@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="database/database.csproj" />
+  <Project Path="Services/Services.csproj" />
+  <Project Path="Telegram_bot/Telegram_bot.csproj" />
+</Solution>

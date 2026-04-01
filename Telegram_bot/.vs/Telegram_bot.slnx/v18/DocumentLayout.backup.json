@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\telegram_bot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|solutionrelative:telegram_bot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\telegram_bot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|solutionrelative:telegram_bot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\telegram_bot\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|solutionrelative:telegram_bot\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\telegram_bot\\services\\telegrambotpollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890AE915-014B-F41B-F101-A0FB9E60C98B}|Telegram_bot\\Telegram_bot.csproj|solutionrelative:telegram_bot\\services\\telegrambotpollingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\database\\appdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|solutionrelative:database\\appdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\database\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|solutionrelative:database\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\database\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|solutionrelative:database\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\database\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|solutionrelative:database\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|c:\\users\\vikto\\source\\repos\\telegram_bot\\database\\database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5D2C7CAA-D63E-7440-65F5-3727EF6D6D5B}|database\\database.csproj|solutionrelative:database\\database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\Program.cs",
+              "RelativeDocumentMoniker": "Telegram_bot\\Program.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\Program.cs",
+              "RelativeToolTip": "Telegram_bot\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:15:35.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TelegramBotPollingService.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\Services\\TelegramBotPollingService.cs",
+              "RelativeDocumentMoniker": "Telegram_bot\\Services\\TelegramBotPollingService.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\Services\\TelegramBotPollingService.cs",
+              "RelativeToolTip": "Telegram_bot\\Services\\TelegramBotPollingService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:14:03.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "database\\ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\ClassDiagram1.cd",
+              "RelativeToolTip": "database\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-02-05T15:10:23.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Telegram_bot\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\appsettings.Development.json",
+              "RelativeToolTip": "Telegram_bot\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T12:13:45.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\appsettings.json",
+              "RelativeDocumentMoniker": "Telegram_bot\\appsettings.json",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\Telegram_bot\\appsettings.json",
+              "RelativeToolTip": "Telegram_bot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T11:46:18.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "database\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Models\\Food.cs",
+              "RelativeToolTip": "database\\Models\\Food.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:52:59.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Models\\User.cs",
+              "RelativeDocumentMoniker": "database\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Models\\User.cs",
+              "RelativeToolTip": "database\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:52:08.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "database.csproj",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\database.csproj",
+              "RelativeDocumentMoniker": "database\\database.csproj",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\database.csproj",
+              "RelativeToolTip": "database\\database.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-01T12:38:23.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appdatabase.cs",
+              "DocumentMoniker": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Appdatabase.cs",
+              "RelativeDocumentMoniker": "database\\Appdatabase.cs",
+              "ToolTip": "C:\\Users\\vikto\\source\\repos\\Telegram_bot\\database\\Appdatabase.cs",
+              "RelativeToolTip": "database\\Appdatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:38:02.341Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
